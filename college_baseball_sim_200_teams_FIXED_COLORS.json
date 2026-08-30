@@ -1,0 +1,2762 @@
+{
+  "conferences": [
+    {
+      "name": "SEC",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 93,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Alabama",
+          "primary": "#A80532",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CACCCE",
+          "prestige": 87,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/alabama.svg"
+        },
+        {
+          "name": "Arkansas",
+          "primary": "#CD1041",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/arkansas.svg"
+        },
+        {
+          "name": "Auburn",
+          "primary": "#172240",
+          "secondary": "#FE3300",
+          "tertiary": "#FFFFFF",
+          "prestige": 90,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/auburn.svg"
+        },
+        {
+          "name": "Florida",
+          "primary": "#2139CE",
+          "secondary": "#FF4208",
+          "tertiary": "#FFFFFF",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "F",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/florida.svg"
+        },
+        {
+          "name": "Georgia",
+          "primary": "#A0000B",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 94,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "G",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/georgia.svg"
+        },
+        {
+          "name": "Kentucky",
+          "primary": "#003399",
+          "secondary": "#FFFFFF",
+          "tertiary": "#EBEBE4",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "K",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/kentucky.svg"
+        },
+        {
+          "name": "LSU",
+          "primary": "#33297B",
+          "secondary": "#FDB827",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "L",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lsu.svg"
+        },
+        {
+          "name": "Mississippi State",
+          "primary": "#762123",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D1D5D8",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "MS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/mississippi-state.svg"
+        },
+        {
+          "name": "Missouri",
+          "primary": "#E8AF11",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "M",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/missouri.svg"
+        },
+        {
+          "name": "Oklahoma",
+          "primary": "#BA0034",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 93,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "O",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/oklahoma.svg"
+        },
+        {
+          "name": "Ole Miss",
+          "primary": "#FF002C",
+          "secondary": "#002C91",
+          "tertiary": "#FFFFFF",
+          "prestige": 87,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "OM",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ole-miss.svg"
+        },
+        {
+          "name": "South Carolina",
+          "primary": "#CD0000",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "SC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/south-carolina.svg"
+        },
+        {
+          "name": "Tennessee",
+          "primary": "#FF8200",
+          "secondary": "#FFFFFF",
+          "tertiary": "#58595B",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "T",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/tennessee.svg"
+        },
+        {
+          "name": "Texas",
+          "primary": "#EE7524",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 92,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "T",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/texas.svg"
+        },
+        {
+          "name": "Texas A&M",
+          "primary": "#5C0025",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 91,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "TAM",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/texas-am.svg"
+        },
+        {
+          "name": "Vanderbilt",
+          "primary": "#C1A875",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "V",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/vanderbilt.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Southeastern%20Conference%20logo.svg"
+    },
+    {
+      "name": "ACC",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 91,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Boston College",
+          "primary": "#821E1E",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "BC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/boston-college.svg"
+        },
+        {
+          "name": "California",
+          "primary": "#003262",
+          "secondary": "#FDB515",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "C",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/california.svg"
+        },
+        {
+          "name": "Clemson",
+          "primary": "#441F6F",
+          "secondary": "#F06014",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "C",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/clemson.svg"
+        },
+        {
+          "name": "Duke",
+          "primary": "#004C7D",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "D",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/duke.svg"
+        },
+        {
+          "name": "Florida State",
+          "primary": "#900028",
+          "secondary": "#A8936B",
+          "tertiary": "#FFFFFF",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "FS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/florida-state.svg"
+        },
+        {
+          "name": "Georgia Tech",
+          "primary": "#FDB813",
+          "secondary": "#160A06",
+          "tertiary": "#FFFFFF",
+          "prestige": 90,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "GT",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/georgia-tech.svg"
+        },
+        {
+          "name": "Louisville",
+          "primary": "#FD0B20",
+          "secondary": "#000000",
+          "tertiary": "#FFC010",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "L",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/louisville.svg"
+        },
+        {
+          "name": "Miami (FL)",
+          "primary": "#F47321",
+          "secondary": "#005030",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "M",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/miami-fl.svg"
+        },
+        {
+          "name": "North Carolina",
+          "primary": "#7BAFD4",
+          "secondary": "#FFFFFF",
+          "tertiary": "#13294B",
+          "prestige": 92,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "NC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/north-carolina.svg"
+        },
+        {
+          "name": "NC State",
+          "primary": "#EF1216",
+          "secondary": "#221E1F",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "NS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/nc-state.svg"
+        },
+        {
+          "name": "Notre Dame",
+          "primary": "#0C2340",
+          "secondary": "#C99700",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "ND",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/notre-dame.svg"
+        },
+        {
+          "name": "Pittsburgh",
+          "primary": "#003594",
+          "secondary": "#FFB81C",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "P",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/pittsburgh.svg"
+        },
+        {
+          "name": "Stanford",
+          "primary": "#8C1515",
+          "secondary": "#FFFFFF",
+          "tertiary": "#2E2D29",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "S",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/stanford.svg"
+        },
+        {
+          "name": "Virginia",
+          "primary": "#232D4B",
+          "secondary": "#F84C1E",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "V",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/virginia.svg"
+        },
+        {
+          "name": "Virginia Tech",
+          "primary": "#630031",
+          "secondary": "#E87722",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "VT",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/virginia-tech.svg"
+        },
+        {
+          "name": "Wake Forest",
+          "primary": "#9E7E38",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "WF",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/wake-forest.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Atlantic%20Coast%20Conference%20logo.svg"
+    },
+    {
+      "name": "Big Ten",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 88,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Illinois",
+          "primary": "#FA6300",
+          "secondary": "#13294B",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/illinois.svg"
+        },
+        {
+          "name": "Indiana",
+          "primary": "#990000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/indiana.svg"
+        },
+        {
+          "name": "Iowa",
+          "primary": "#FFD700",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/iowa.svg"
+        },
+        {
+          "name": "Maryland",
+          "primary": "#E03A3E",
+          "secondary": "#FFD520",
+          "tertiary": "#000000",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/maryland.svg"
+        },
+        {
+          "name": "Michigan",
+          "primary": "#00274C",
+          "secondary": "#FFCB05",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/michigan.svg"
+        },
+        {
+          "name": "Michigan State",
+          "primary": "#18453B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "MS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/michigan-state.svg"
+        },
+        {
+          "name": "Minnesota",
+          "primary": "#7F011B",
+          "secondary": "#FFF63E",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/minnesota.svg"
+        },
+        {
+          "name": "Nebraska",
+          "primary": "#E41C38",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 86,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "N",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/nebraska.svg"
+        },
+        {
+          "name": "Northwestern",
+          "primary": "#4E2A84",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "N",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/northwestern.svg"
+        },
+        {
+          "name": "Ohio State",
+          "primary": "#DE3121",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C5CCCF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "OS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ohio-state.svg"
+        },
+        {
+          "name": "Oregon",
+          "primary": "#044520",
+          "secondary": "#F4E600",
+          "tertiary": "#FFFFFF",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "O",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/oregon.svg"
+        },
+        {
+          "name": "Penn State",
+          "primary": "#00265D",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "PS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/penn-state.svg"
+        },
+        {
+          "name": "Purdue",
+          "primary": "#CEB888",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "P",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/purdue.svg"
+        },
+        {
+          "name": "Rutgers",
+          "primary": "#CC0033",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "R",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/rutgers.svg"
+        },
+        {
+          "name": "UCLA",
+          "primary": "#2D68C4",
+          "secondary": "#F2A900",
+          "tertiary": "#FFFFFF",
+          "prestige": 94,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "U",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ucla.svg"
+        },
+        {
+          "name": "USC",
+          "primary": "#990000",
+          "secondary": "#FFC72C",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/usc.svg"
+        },
+        {
+          "name": "Washington",
+          "primary": "#4B2E83",
+          "secondary": "#B7A57A",
+          "tertiary": "#FFFFFF",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "W",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/washington.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Big%20Ten%20Conference%20logo.svg"
+    },
+    {
+      "name": "Big 12",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 87,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Arizona",
+          "primary": "#003559",
+          "secondary": "#BB003A",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "A",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/arizona.svg"
+        },
+        {
+          "name": "Arizona State",
+          "primary": "#96203D",
+          "secondary": "#FEC927",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "AS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/arizona-state.svg"
+        },
+        {
+          "name": "Baylor",
+          "primary": "#008649",
+          "secondary": "#FFC227",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "B",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/baylor.svg"
+        },
+        {
+          "name": "BYU",
+          "primary": "#002D62",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "B",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/byu.svg"
+        },
+        {
+          "name": "Cincinnati",
+          "primary": "#FD0026",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "C",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/cincinnati.svg"
+        },
+        {
+          "name": "Houston",
+          "primary": "#C8102E",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "H",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/houston.svg"
+        },
+        {
+          "name": "Kansas",
+          "primary": "#0051BA",
+          "secondary": "#E8000D",
+          "tertiary": "#FFFFFF",
+          "prestige": 86,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "K",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/kansas.svg"
+        },
+        {
+          "name": "Kansas State",
+          "primary": "#512888",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "KS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/kansas-state.svg"
+        },
+        {
+          "name": "Oklahoma State",
+          "primary": "#FF7300",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "OS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/oklahoma-state.svg"
+        },
+        {
+          "name": "TCU",
+          "primary": "#4D1979",
+          "secondary": "#FFFFFF",
+          "tertiary": "#A3A9AC",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "T",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/tcu.svg"
+        },
+        {
+          "name": "Texas Tech",
+          "primary": "#CC0000",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "TT",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/texas-tech.svg"
+        },
+        {
+          "name": "UCF",
+          "primary": "#000000",
+          "secondary": "#FFC904",
+          "tertiary": "#FFFFFF",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ucf.svg"
+        },
+        {
+          "name": "Utah",
+          "primary": "#CC0000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/utah.svg"
+        },
+        {
+          "name": "West Virginia",
+          "primary": "#002855",
+          "secondary": "#EAAA00",
+          "tertiary": "#FFFFFF",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "WV",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/west-virginia.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Big%2012%20Conference.svg"
+    },
+    {
+      "name": "Sun Belt",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 65,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "App State",
+          "primary": "#000000",
+          "secondary": "#FFCC00",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "AS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/appalachian-state.svg"
+        },
+        {
+          "name": "Arkansas State",
+          "primary": "#ED1B2E",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "AS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/arkansas-state.svg"
+        },
+        {
+          "name": "Coastal Carolina",
+          "primary": "#009297",
+          "secondary": "#D59C3A",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/coastal-carolina.svg"
+        },
+        {
+          "name": "Georgia Southern",
+          "primary": "#003775",
+          "secondary": "#9B8348",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/georgia-southern.svg"
+        },
+        {
+          "name": "Georgia State",
+          "primary": "#005DAA",
+          "secondary": "#F8112B",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/georgia-state.svg"
+        },
+        {
+          "name": "James Madison",
+          "primary": "#450084",
+          "secondary": "#CBB677",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "JM",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/james-madison.svg"
+        },
+        {
+          "name": "Louisiana",
+          "primary": "#D73347",
+          "secondary": "#F4A42A",
+          "tertiary": "#231F20",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "L",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/louisiana.svg"
+        },
+        {
+          "name": "Marshall",
+          "primary": "#00B140",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "M",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/marshall.svg"
+        },
+        {
+          "name": "Old Dominion",
+          "primary": "#003057",
+          "secondary": "#A2AAAD",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "OD",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/old-dominion.svg"
+        },
+        {
+          "name": "South Alabama",
+          "primary": "#003E7E",
+          "secondary": "#D11241",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SA",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/south-alabama.svg"
+        },
+        {
+          "name": "Southern Miss",
+          "primary": "#000000",
+          "secondary": "#FFC72C",
+          "tertiary": "#FFFFFF",
+          "prestige": 85,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "SM",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/southern-miss.svg"
+        },
+        {
+          "name": "Texas State",
+          "primary": "#501214",
+          "secondary": "#B4975A",
+          "tertiary": "#FFFFFF",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "TS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/texas-state.svg"
+        },
+        {
+          "name": "Troy",
+          "primary": "#AE0210",
+          "secondary": "#6E7272",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "T",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/troy.svg"
+        },
+        {
+          "name": "ULM",
+          "primary": "#98012E",
+          "secondary": "#B38807",
+          "tertiary": "#231F20",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ul-monroe.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Sun%20Belt%20Conference%202020%20logo.svg"
+    },
+    {
+      "name": "American",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 63,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Charlotte",
+          "primary": "#006331",
+          "secondary": "#FFFFFF",
+          "tertiary": "#949431",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "C",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/charlotte.svg"
+        },
+        {
+          "name": "East Carolina",
+          "primary": "#4A1F68",
+          "secondary": "#FFCE28",
+          "tertiary": "#000000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "EC",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/east-carolina.svg"
+        },
+        {
+          "name": "FAU",
+          "primary": "#004B85",
+          "secondary": "#CD1041",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "F",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/florida-atlantic.svg"
+        },
+        {
+          "name": "Memphis",
+          "primary": "#003087",
+          "secondary": "#8D9093",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "M",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/memphis.svg"
+        },
+        {
+          "name": "Rice",
+          "primary": "#00205B",
+          "secondary": "#C1C6C8",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "R",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/rice.svg"
+        },
+        {
+          "name": "South Florida",
+          "primary": "#006747",
+          "secondary": "#CFC493",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SF",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/south-florida.svg"
+        },
+        {
+          "name": "Tulane",
+          "primary": "#006747",
+          "secondary": "#C2B280",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "T",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/tulane.svg"
+        },
+        {
+          "name": "UAB",
+          "primary": "#1E6B52",
+          "secondary": "#F7B718",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uab.svg"
+        },
+        {
+          "name": "UTSA",
+          "primary": "#002A5C",
+          "secondary": "#F47321",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/utsa.svg"
+        },
+        {
+          "name": "Wichita State",
+          "primary": "#FFCD00",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "WS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/wichita-state.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/American%20Athletic%20Conference%20logo.svg"
+    },
+    {
+      "name": "C-USA",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 61,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Dallas Baptist",
+          "primary": "#003B71",
+          "secondary": "#FFFFFF",
+          "tertiary": "#E5A823",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "DB",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/dallas-baptist.svg"
+        },
+        {
+          "name": "Delaware",
+          "primary": "#00539B",
+          "secondary": "#FFD200",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "D",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/delaware.svg"
+        },
+        {
+          "name": "FIU",
+          "primary": "#002D62",
+          "secondary": "#C5960B",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "F",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/florida-international.svg"
+        },
+        {
+          "name": "Jacksonville State",
+          "primary": "#C8102E",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "JS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/jacksonville-state.svg"
+        },
+        {
+          "name": "Kennesaw State",
+          "primary": "#FFC629",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "KS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/kennesaw-state.svg"
+        },
+        {
+          "name": "Liberty",
+          "primary": "#002D62",
+          "secondary": "#A6192E",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "L",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/liberty.svg"
+        },
+        {
+          "name": "Louisiana Tech",
+          "primary": "#006AB5",
+          "secondary": "#ED1C24",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "LT",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/louisiana-tech.svg"
+        },
+        {
+          "name": "Middle Tennessee",
+          "primary": "#0066CC",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "MT",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/middle-tennessee.svg"
+        },
+        {
+          "name": "Missouri State",
+          "primary": "#5F0000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "MS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/missouri-state.svg"
+        },
+        {
+          "name": "New Mexico State",
+          "primary": "#8B0015",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "NMS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/new-mexico-state.svg"
+        },
+        {
+          "name": "Sam Houston State",
+          "primary": "#F78F1E",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SHS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/sam-houston-state.svg"
+        },
+        {
+          "name": "Western Kentucky",
+          "primary": "#BF0D3E",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "WK",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/western-kentucky.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Conference%20USA%20logo%20%282013-2023%29.svg"
+    },
+    {
+      "name": "Big West",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 61,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Cal Poly",
+          "primary": "#123C31",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFF1D0",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "CP",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/cal-poly.svg"
+        },
+        {
+          "name": "Cal State Bakersfield",
+          "primary": "#005DAB",
+          "secondary": "#FFD204",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSB",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/cal-state-bakersfield.svg"
+        },
+        {
+          "name": "Cal State Fullerton",
+          "primary": "#003768",
+          "secondary": "#F68F1E",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSF",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/cal-state-fullerton.svg"
+        },
+        {
+          "name": "Cal State Northridge",
+          "primary": "#CD1041",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSN",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/cal-state-northridge.svg"
+        },
+        {
+          "name": "Hawaii",
+          "primary": "#024731",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "H",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/hawaii.svg"
+        },
+        {
+          "name": "Long Beach State",
+          "primary": "#000000",
+          "secondary": "#FFC72C",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "LBS",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/long-beach-state.svg"
+        },
+        {
+          "name": "UC Davis",
+          "primary": "#022851",
+          "secondary": "#B3A369",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UD",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uc-davis.svg"
+        },
+        {
+          "name": "UC Irvine",
+          "primary": "#0064A4",
+          "secondary": "#FFD200",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UI",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uc-irvine.svg"
+        },
+        {
+          "name": "UC Riverside",
+          "primary": "#003DA5",
+          "secondary": "#F1C400",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UR",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uc-riverside.svg"
+        },
+        {
+          "name": "UC San Diego",
+          "primary": "#182B49",
+          "secondary": "#FFCD00",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "USD",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uc-san-diego.svg"
+        },
+        {
+          "name": "UC Santa Barbara",
+          "primary": "#003660",
+          "secondary": "#FEBC11",
+          "tertiary": "#FFFFFF",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "USB",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uc-santa-barbara.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Big%20West%20Conference%20logo%202021.svg"
+    },
+    {
+      "name": "WCC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 59,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Gonzaga",
+          "primary": "#041E42",
+          "secondary": "#C8102E",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "G",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/gonzaga.svg"
+        },
+        {
+          "name": "Loyola Marymount",
+          "primary": "#00314A",
+          "secondary": "#8C0029",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LM",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/loyola-marymount.svg"
+        },
+        {
+          "name": "Pacific",
+          "primary": "#F47820",
+          "secondary": "#231F20",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/pacific.svg"
+        },
+        {
+          "name": "Pepperdine",
+          "primary": "#00205B",
+          "secondary": "#C7A252",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/pepperdine.svg"
+        },
+        {
+          "name": "Portland",
+          "primary": "#9D2235",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/portland.svg"
+        },
+        {
+          "name": "Saint Mary\u2019s",
+          "primary": "#003768",
+          "secondary": "#E51B24",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SM",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/saint-marys.svg"
+        },
+        {
+          "name": "San Diego",
+          "primary": "#002855",
+          "secondary": "#C69214",
+          "tertiary": "#FFFFFF",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SD",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/san-diego.svg"
+        },
+        {
+          "name": "San Francisco",
+          "primary": "#00543C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SF",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/san-francisco.svg"
+        },
+        {
+          "name": "Santa Clara",
+          "primary": "#862633",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SC",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/santa-clara.svg"
+        },
+        {
+          "name": "Seattle",
+          "primary": "#C8102E",
+          "secondary": "#FFFFFF",
+          "tertiary": "#003B5C",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/seattle.svg"
+        },
+        {
+          "name": "Oregon State",
+          "primary": "#AE3800",
+          "secondary": "#000203",
+          "tertiary": "#FFFFFF",
+          "prestige": 90,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "ORST",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/oregon-state.svg"
+        },
+        {
+          "name": "Washington State",
+          "primary": "#981E32",
+          "secondary": "#5E6A71",
+          "tertiary": "#FFFFFF",
+          "prestige": 76,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "WSU",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/washington-state.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/West%20Coast%20Conference%20logo.svg"
+    },
+    {
+      "name": "Southern",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 57,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "East Tennessee State",
+          "primary": "#025BA3",
+          "secondary": "#BE9434",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "ETS",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/east-tennessee-state.svg"
+        },
+        {
+          "name": "Mercer",
+          "primary": "#F76800",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "M",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/mercer.svg"
+        },
+        {
+          "name": "Samford",
+          "primary": "#C72D30",
+          "secondary": "#005485",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/samford.svg"
+        },
+        {
+          "name": "The Citadel",
+          "primary": "#002B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/the-citadel.svg"
+        },
+        {
+          "name": "UNC Greensboro",
+          "primary": "#0F2044",
+          "secondary": "#FFCC00",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "UG",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/unc-greensboro.svg"
+        },
+        {
+          "name": "VMI",
+          "primary": "#8A0D0D",
+          "secondary": "#FFCC00",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/vmi.svg"
+        },
+        {
+          "name": "Western Carolina",
+          "primary": "#592C88",
+          "secondary": "#F9A01B",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WC",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/western-carolina.svg"
+        },
+        {
+          "name": "Wofford",
+          "primary": "#000000",
+          "secondary": "#8A1C1C",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "W",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/wofford.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Southern%20Conference%20logo.svg"
+    },
+    {
+      "name": "MVC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 56,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Belmont",
+          "primary": "#2A3F76",
+          "secondary": "#E82645",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/belmont.svg"
+        },
+        {
+          "name": "Bradley",
+          "primary": "#FF151A",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/bradley.svg"
+        },
+        {
+          "name": "Evansville",
+          "primary": "#663399",
+          "secondary": "#FF6B0F",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "E",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/evansville.svg"
+        },
+        {
+          "name": "Illinois State",
+          "primary": "#CE1126",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/illinois-state.svg"
+        },
+        {
+          "name": "Indiana State",
+          "primary": "#004B8D",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/indiana-state.svg"
+        },
+        {
+          "name": "Murray State",
+          "primary": "#002855",
+          "secondary": "#C8102E",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "MS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/murray-state.svg"
+        },
+        {
+          "name": "Southern Illinois",
+          "primary": "#800000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SI",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/southern-illinois.svg"
+        },
+        {
+          "name": "UIC",
+          "primary": "#FFCC00",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "U",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/uic.svg"
+        },
+        {
+          "name": "Valparaiso",
+          "primary": "#5B2C83",
+          "secondary": "#F2C75C",
+          "tertiary": "#FFFFFF",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/valparaiso.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Missouri%20Valley%20Conference%20logo.svg"
+    },
+    {
+      "name": "Southland",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 54,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Houston Christian",
+          "primary": "#003B5C",
+          "secondary": "#F1B434",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "HC",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/houston-christian.svg"
+        },
+        {
+          "name": "Incarnate Word",
+          "primary": "#A6192E",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IW",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/incarnate-word.svg"
+        },
+        {
+          "name": "Lamar",
+          "primary": "#D50032",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lamar.svg"
+        },
+        {
+          "name": "McNeese",
+          "primary": "#00529B",
+          "secondary": "#FFD100",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "M",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/mcneese.svg"
+        },
+        {
+          "name": "New Orleans",
+          "primary": "#003087",
+          "secondary": "#C8102E",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NO",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/new-orleans.svg"
+        },
+        {
+          "name": "Nicholls",
+          "primary": "#C8102E",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "N",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/nicholls.svg"
+        },
+        {
+          "name": "Northwestern State",
+          "primary": "#461D7C",
+          "secondary": "#FDD023",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NS",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/northwestern-state.svg"
+        },
+        {
+          "name": "Southeastern Louisiana",
+          "primary": "#006633",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SL",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/southeastern-louisiana.svg"
+        },
+        {
+          "name": "Stephen F. Austin",
+          "primary": "#51247A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SFA",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/stephen-f-austin.svg"
+        },
+        {
+          "name": "Texas A&M-Corpus Christi",
+          "primary": "#006C67",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TAMC",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/texas-am-corpus-christi.svg"
+        },
+        {
+          "name": "UTRGV",
+          "primary": "#003B5C",
+          "secondary": "#F6B221",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "U",
+          "region": "Southwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ut-rio-grande-valley.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Southland%20Conference%20primary%20logo.svg"
+    },
+    {
+      "name": "ASUN",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 53,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Austin Peay",
+          "primary": "#8E0B0B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "AP",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/austin-peay.svg"
+        },
+        {
+          "name": "Bellarmine",
+          "primary": "#AD0000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/bellarmine.svg"
+        },
+        {
+          "name": "Central Arkansas",
+          "primary": "#4F2683",
+          "secondary": "#FFFFFF",
+          "tertiary": "#939BA1",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "CA",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/central-arkansas.svg"
+        },
+        {
+          "name": "Eastern Kentucky",
+          "primary": "#730B27",
+          "secondary": "#FFFFFF",
+          "tertiary": "#A7AAAB",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "EK",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/eastern-kentucky.svg"
+        },
+        {
+          "name": "FGCU",
+          "primary": "#009569",
+          "secondary": "#702D07",
+          "tertiary": "#D1B07F",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "F",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/florida-gulf-coast.svg"
+        },
+        {
+          "name": "Jacksonville",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "J",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/jacksonville.svg"
+        },
+        {
+          "name": "Lipscomb",
+          "primary": "#002D62",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C7A252",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lipscomb.svg"
+        },
+        {
+          "name": "North Alabama",
+          "primary": "#5F0000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NA",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/north-alabama.svg"
+        },
+        {
+          "name": "North Florida",
+          "primary": "#00529B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D4A017",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NF",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/north-florida.svg"
+        },
+        {
+          "name": "Queens",
+          "primary": "#007A53",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "Q",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/queens.svg"
+        },
+        {
+          "name": "Stetson",
+          "primary": "#00529B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/stetson.svg"
+        },
+        {
+          "name": "West Georgia",
+          "primary": "#4F2D7F",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D7A900",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WG",
+          "region": "Southeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/west-georgia.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Atlantic%20Sun%20Conference%20logo.svg"
+    },
+    {
+      "name": "Big East",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 54,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Butler",
+          "primary": "#0D1361",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/butler.svg"
+        },
+        {
+          "name": "Connecticut",
+          "primary": "#0A1D5A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#B2B2AE",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/connecticut.svg"
+        },
+        {
+          "name": "Creighton",
+          "primary": "#192DAA",
+          "secondary": "#F2B43B",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/creighton.svg"
+        },
+        {
+          "name": "Georgetown",
+          "primary": "#49487C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#AC928A",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "G",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/georgetown.svg"
+        },
+        {
+          "name": "St. John\u2019s",
+          "primary": "#D71920",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 78,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "SJ",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/st-johns.svg"
+        },
+        {
+          "name": "Seton Hall",
+          "primary": "#004488",
+          "secondary": "#FFFFFF",
+          "tertiary": "#9B111E",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SH",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/seton-hall.svg"
+        },
+        {
+          "name": "Villanova",
+          "primary": "#00205B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#89CFF0",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/villanova.svg"
+        },
+        {
+          "name": "Xavier",
+          "primary": "#0C2340",
+          "secondary": "#9EA2A2",
+          "tertiary": "#FFFFFF",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "X",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/xavier.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Big%20East%20Conference%20logo.svg"
+    },
+    {
+      "name": "A-10",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 53,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Davidson",
+          "primary": "#E51937",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "D",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/davidson.svg"
+        },
+        {
+          "name": "Dayton",
+          "primary": "#E70808",
+          "secondary": "#151A66",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "D",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/dayton.svg"
+        },
+        {
+          "name": "Fordham",
+          "primary": "#830032",
+          "secondary": "#FFFFFF",
+          "tertiary": "#1E1A1B",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "F",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/fordham.svg"
+        },
+        {
+          "name": "George Mason",
+          "primary": "#006539",
+          "secondary": "#FBC52B",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "GM",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/george-mason.svg"
+        },
+        {
+          "name": "George Washington",
+          "primary": "#063065",
+          "secondary": "#FFB923",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "GW",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/george-washington.svg"
+        },
+        {
+          "name": "La Salle",
+          "primary": "#000F4C",
+          "secondary": "#FFF200",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LS",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/la-salle.svg"
+        },
+        {
+          "name": "Rhode Island",
+          "primary": "#75B2DD",
+          "secondary": "#002147",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "RI",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/rhode-island.svg"
+        },
+        {
+          "name": "Richmond",
+          "primary": "#003DA5",
+          "secondary": "#E57200",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "R",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/richmond.svg"
+        },
+        {
+          "name": "Saint Louis",
+          "primary": "#00539C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SL",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/saint-louis.svg"
+        },
+        {
+          "name": "VCU",
+          "primary": "#000000",
+          "secondary": "#F8B800",
+          "tertiary": "#FFFFFF",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/vcu.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Atlantic%2010%20Conference%20logo.svg"
+    },
+    {
+      "name": "OVC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 49,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Eastern Illinois",
+          "primary": "#0675D0",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "EI",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/eastern-illinois.svg"
+        },
+        {
+          "name": "Lindenwood",
+          "primary": "#000000",
+          "secondary": "#D2B55B",
+          "tertiary": "#FFFFFF",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lindenwood.svg"
+        },
+        {
+          "name": "Little Rock",
+          "primary": "#AD0000",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 80,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "LR",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/little-rock.svg"
+        },
+        {
+          "name": "Morehead State",
+          "primary": "#003366",
+          "secondary": "#FFD51D",
+          "tertiary": "#FFFFFF",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "MS",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/morehead-state.svg"
+        },
+        {
+          "name": "SIUE",
+          "primary": "#E31937",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/siue.svg"
+        },
+        {
+          "name": "Southeast Missouri",
+          "primary": "#C8102E",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SM",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/southeast-missouri.svg"
+        },
+        {
+          "name": "Southern Indiana",
+          "primary": "#800000",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SI",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/southern-indiana.svg"
+        },
+        {
+          "name": "Tennessee Tech",
+          "primary": "#4F2683",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TT",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/tennessee-tech.svg"
+        },
+        {
+          "name": "UT Martin",
+          "primary": "#002D62",
+          "secondary": "#FFB81C",
+          "tertiary": "#FFFFFF",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "UM",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/ut-martin.svg"
+        },
+        {
+          "name": "Western Illinois",
+          "primary": "#482D8B",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WI",
+          "region": "Midwest",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/western-illinois.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Ohio%20Valley%20Conference%20logo.svg"
+    },
+    {
+      "name": "Patriot",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 43,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Army",
+          "primary": "#000000",
+          "secondary": "#D19D00",
+          "tertiary": "#FFFFFF",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "A",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/army.svg"
+        },
+        {
+          "name": "Bucknell",
+          "primary": "#000064",
+          "secondary": "#FF7000",
+          "tertiary": "#FFFFFF",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/bucknell.svg"
+        },
+        {
+          "name": "Holy Cross",
+          "primary": "#4E2A84",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "HC",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/holy-cross.svg"
+        },
+        {
+          "name": "Lafayette",
+          "primary": "#9D2235",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lafayette.svg"
+        },
+        {
+          "name": "Lehigh",
+          "primary": "#653819",
+          "secondary": "#FFFFFF",
+          "tertiary": "#A89F88",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/lehigh.svg"
+        },
+        {
+          "name": "Navy",
+          "primary": "#00205B",
+          "secondary": "#C5B783",
+          "tertiary": "#FFFFFF",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "N",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/navy.svg"
+        },
+        {
+          "name": "Colgate",
+          "primary": "#8B011D",
+          "secondary": "#FFFFFF",
+          "tertiary": "#241F20",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/colgate.svg"
+        },
+        {
+          "name": "Loyola Maryland",
+          "primary": "#016540",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LM",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/loyola-maryland.svg"
+        },
+        {
+          "name": "Boston University",
+          "primary": "#DD072E",
+          "secondary": "#000000",
+          "tertiary": "#FFFFFF",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "BU",
+          "region": "Northeast",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/boston-university.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Patriot%20League%20logo.png"
+    },
+    {
+      "name": "WAC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 50,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Grand Canyon",
+          "primary": "#522398",
+          "secondary": "#A89968",
+          "tertiary": "#FFFFFF",
+          "prestige": 76,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GCU",
+          "region": "West",
+          "logoURL": "https://ncaa-api.henrygd.me/logo/grand-canyon.svg"
+        }
+      ],
+      "conferenceLogoURL": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Western%20Athletic%20Conference%20logo.svg"
+    }
+  ],
+  "independents": [],
+  "rivalries": [
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Texas A&M",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "Oklahoma",
+      "teamB": "Oklahoma State",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida",
+      "teamB": "Florida State",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia",
+      "teamB": "Georgia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "Clemson",
+      "teamB": "South Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "North Carolina",
+      "teamB": "NC State",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana",
+      "teamB": "ULM",
+      "mutual": true
+    },
+    {
+      "teamA": "Southern Miss",
+      "teamB": "Louisiana Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "East Carolina",
+      "teamB": "Charlotte",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "West Virginia",
+      "teamB": "Pittsburgh",
+      "mutual": true
+    },
+    {
+      "teamA": "Coastal Carolina",
+      "teamB": "App State",
+      "mutual": true
+    },
+    {
+      "teamA": "Cal Poly",
+      "teamB": "UC Santa Barbara",
+      "mutual": true
+    },
+    {
+      "teamA": "UC Irvine",
+      "teamB": "Long Beach State",
+      "mutual": true
+    },
+    {
+      "teamA": "Gonzaga",
+      "teamB": "Washington State",
+      "mutual": true
+    }
+  ],
+  "protectedPairs": [
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Texas A&M",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "North Carolina",
+      "teamB": "NC State",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana",
+      "teamB": "ULM",
+      "mutual": true
+    },
+    {
+      "teamA": "East Carolina",
+      "teamB": "Charlotte",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "Coastal Carolina",
+      "teamB": "App State",
+      "mutual": true
+    },
+    {
+      "teamA": "Cal Poly",
+      "teamB": "UC Santa Barbara",
+      "mutual": true
+    },
+    {
+      "teamA": "UC Irvine",
+      "teamB": "Long Beach State",
+      "mutual": true
+    }
+  ],
+  "tournamentLogoURL": "",
+  "subdivisionTeams": [],
+  "awardCustomizations": [
+    {
+      "awardType": "Best Player Award",
+      "customName": "National Player of the Year"
+    },
+    {
+      "awardType": "Best Offensive Player Award",
+      "customName": "National Offensive Player of the Year"
+    },
+    {
+      "awardType": "Starting Pitcher of the Year",
+      "customName": "National Pitcher of the Year"
+    }
+  ]
+}
