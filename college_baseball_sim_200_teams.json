@@ -1,0 +1,2544 @@
+{
+  "conferences": [
+    {
+      "name": "SEC",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 93,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Alabama",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 87,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast"
+        },
+        {
+          "name": "Arkansas",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast"
+        },
+        {
+          "name": "Auburn",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 90,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "A",
+          "region": "Southeast"
+        },
+        {
+          "name": "Florida",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "F",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 94,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "G",
+          "region": "Southeast"
+        },
+        {
+          "name": "Kentucky",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "K",
+          "region": "Southeast"
+        },
+        {
+          "name": "LSU",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "L",
+          "region": "Southeast"
+        },
+        {
+          "name": "Mississippi State",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "MS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Missouri",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "M",
+          "region": "Southeast"
+        },
+        {
+          "name": "Oklahoma",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 93,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "O",
+          "region": "Southeast"
+        },
+        {
+          "name": "Ole Miss",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 87,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "OM",
+          "region": "Southeast"
+        },
+        {
+          "name": "South Carolina",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "SC",
+          "region": "Southeast"
+        },
+        {
+          "name": "Tennessee",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "T",
+          "region": "Southeast"
+        },
+        {
+          "name": "Texas",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 92,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "T",
+          "region": "Southeast"
+        },
+        {
+          "name": "Texas A&M",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 91,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "TAM",
+          "region": "Southeast"
+        },
+        {
+          "name": "Vanderbilt",
+          "primary": "#9E1B32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "V",
+          "region": "Southeast"
+        }
+      ]
+    },
+    {
+      "name": "ACC",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 91,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Boston College",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "BC",
+          "region": "Southeast"
+        },
+        {
+          "name": "California",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "C",
+          "region": "Southeast"
+        },
+        {
+          "name": "Clemson",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "C",
+          "region": "Southeast"
+        },
+        {
+          "name": "Duke",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "D",
+          "region": "Southeast"
+        },
+        {
+          "name": "Florida State",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "FS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia Tech",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 90,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "GT",
+          "region": "Southeast"
+        },
+        {
+          "name": "Louisville",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "L",
+          "region": "Southeast"
+        },
+        {
+          "name": "Miami (FL)",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "M",
+          "region": "Southeast"
+        },
+        {
+          "name": "North Carolina",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 92,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "NC",
+          "region": "Southeast"
+        },
+        {
+          "name": "NC State",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "NS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Notre Dame",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "ND",
+          "region": "Southeast"
+        },
+        {
+          "name": "Pittsburgh",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "P",
+          "region": "Southeast"
+        },
+        {
+          "name": "Stanford",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "S",
+          "region": "Southeast"
+        },
+        {
+          "name": "Virginia",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "V",
+          "region": "Southeast"
+        },
+        {
+          "name": "Virginia Tech",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "VT",
+          "region": "Southeast"
+        },
+        {
+          "name": "Wake Forest",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 84,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "WF",
+          "region": "Southeast"
+        }
+      ]
+    },
+    {
+      "name": "Big Ten",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 88,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Illinois",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest"
+        },
+        {
+          "name": "Indiana",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest"
+        },
+        {
+          "name": "Iowa",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "I",
+          "region": "Midwest"
+        },
+        {
+          "name": "Maryland",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest"
+        },
+        {
+          "name": "Michigan",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest"
+        },
+        {
+          "name": "Michigan State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "MS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Minnesota",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "M",
+          "region": "Midwest"
+        },
+        {
+          "name": "Nebraska",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 86,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "N",
+          "region": "Midwest"
+        },
+        {
+          "name": "Northwestern",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "N",
+          "region": "Midwest"
+        },
+        {
+          "name": "Ohio State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "OS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Oregon",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 89,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "O",
+          "region": "Midwest"
+        },
+        {
+          "name": "Penn State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "PS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Purdue",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "P",
+          "region": "Midwest"
+        },
+        {
+          "name": "Rutgers",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "R",
+          "region": "Midwest"
+        },
+        {
+          "name": "UCLA",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 94,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "U",
+          "region": "Midwest"
+        },
+        {
+          "name": "USC",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Midwest"
+        },
+        {
+          "name": "Washington",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 83,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "W",
+          "region": "Midwest"
+        }
+      ]
+    },
+    {
+      "name": "Big 12",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 87,
+      "tier": "Power",
+      "teams": [
+        {
+          "name": "Arizona",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "A",
+          "region": "Southwest"
+        },
+        {
+          "name": "Arizona State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "AS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Baylor",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "B",
+          "region": "Southwest"
+        },
+        {
+          "name": "BYU",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "B",
+          "region": "Southwest"
+        },
+        {
+          "name": "Cincinnati",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "C",
+          "region": "Southwest"
+        },
+        {
+          "name": "Houston",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "H",
+          "region": "Southwest"
+        },
+        {
+          "name": "Kansas",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 86,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "K",
+          "region": "Southwest"
+        },
+        {
+          "name": "Kansas State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "KS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Oklahoma State",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "OS",
+          "region": "Southwest"
+        },
+        {
+          "name": "TCU",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "T",
+          "region": "Southwest"
+        },
+        {
+          "name": "Texas Tech",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "TT",
+          "region": "Southwest"
+        },
+        {
+          "name": "UCF",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Southwest"
+        },
+        {
+          "name": "Utah",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "U",
+          "region": "Southwest"
+        },
+        {
+          "name": "West Virginia",
+          "primary": "#003366",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 88,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "WV",
+          "region": "Southwest"
+        }
+      ]
+    },
+    {
+      "name": "Sun Belt",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 65,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "App State",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "AS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Arkansas State",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "AS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Coastal Carolina",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CC",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia Southern",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Georgia State",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GS",
+          "region": "Southeast"
+        },
+        {
+          "name": "James Madison",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "JM",
+          "region": "Southeast"
+        },
+        {
+          "name": "Louisiana",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "L",
+          "region": "Southeast"
+        },
+        {
+          "name": "Marshall",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "M",
+          "region": "Southeast"
+        },
+        {
+          "name": "Old Dominion",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "OD",
+          "region": "Southeast"
+        },
+        {
+          "name": "South Alabama",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Southern Miss",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 85,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Power Pitching",
+          "abbreviation": "SM",
+          "region": "Southeast"
+        },
+        {
+          "name": "Texas State",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "TS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Troy",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "T",
+          "region": "Southeast"
+        },
+        {
+          "name": "ULM",
+          "primary": "#0B5A3C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F4B41A",
+          "prestige": 60,
+          "offenseScheme": "contact",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southeast"
+        }
+      ]
+    },
+    {
+      "name": "American",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 63,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Charlotte",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "C",
+          "region": "Southwest"
+        },
+        {
+          "name": "East Carolina",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "EC",
+          "region": "Southwest"
+        },
+        {
+          "name": "FAU",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "F",
+          "region": "Southwest"
+        },
+        {
+          "name": "Memphis",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "M",
+          "region": "Southwest"
+        },
+        {
+          "name": "Rice",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "R",
+          "region": "Southwest"
+        },
+        {
+          "name": "South Florida",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SF",
+          "region": "Southwest"
+        },
+        {
+          "name": "Tulane",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "T",
+          "region": "Southwest"
+        },
+        {
+          "name": "UAB",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southwest"
+        },
+        {
+          "name": "UTSA",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "U",
+          "region": "Southwest"
+        },
+        {
+          "name": "Wichita State",
+          "primary": "#0C2340",
+          "secondary": "#FFFFFF",
+          "tertiary": "#CC0000",
+          "prestige": 58,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "WS",
+          "region": "Southwest"
+        }
+      ]
+    },
+    {
+      "name": "C-USA",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 61,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Dallas Baptist",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "DB",
+          "region": "Southwest"
+        },
+        {
+          "name": "Delaware",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "D",
+          "region": "Southwest"
+        },
+        {
+          "name": "FIU",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "F",
+          "region": "Southwest"
+        },
+        {
+          "name": "Jacksonville State",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "JS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Kennesaw State",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "KS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Liberty",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "L",
+          "region": "Southwest"
+        },
+        {
+          "name": "Louisiana Tech",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "LT",
+          "region": "Southwest"
+        },
+        {
+          "name": "Middle Tennessee",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "MT",
+          "region": "Southwest"
+        },
+        {
+          "name": "Missouri State",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "MS",
+          "region": "Southwest"
+        },
+        {
+          "name": "New Mexico State",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "NMS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Sam Houston State",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "SHS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Western Kentucky",
+          "primary": "#006747",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "WK",
+          "region": "Southwest"
+        }
+      ]
+    },
+    {
+      "name": "Big West",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 61,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Cal Poly",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 82,
+          "offenseScheme": "powerFirst",
+          "defenseScheme": "Balanced",
+          "abbreviation": "CP",
+          "region": "West"
+        },
+        {
+          "name": "Cal State Bakersfield",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSB",
+          "region": "West"
+        },
+        {
+          "name": "Cal State Fullerton",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSF",
+          "region": "West"
+        },
+        {
+          "name": "Cal State Northridge",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "CSN",
+          "region": "West"
+        },
+        {
+          "name": "Hawaii",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "H",
+          "region": "West"
+        },
+        {
+          "name": "Long Beach State",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "LBS",
+          "region": "West"
+        },
+        {
+          "name": "UC Davis",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UD",
+          "region": "West"
+        },
+        {
+          "name": "UC Irvine",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UI",
+          "region": "West"
+        },
+        {
+          "name": "UC Riverside",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "UR",
+          "region": "West"
+        },
+        {
+          "name": "UC San Diego",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "USD",
+          "region": "West"
+        },
+        {
+          "name": "UC Santa Barbara",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 56,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "USB",
+          "region": "West"
+        }
+      ]
+    },
+    {
+      "name": "WCC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 59,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Gonzaga",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "G",
+          "region": "West"
+        },
+        {
+          "name": "Loyola Marymount",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LM",
+          "region": "West"
+        },
+        {
+          "name": "Pacific",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West"
+        },
+        {
+          "name": "Pepperdine",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West"
+        },
+        {
+          "name": "Portland",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "P",
+          "region": "West"
+        },
+        {
+          "name": "Saint Mary’s",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SM",
+          "region": "West"
+        },
+        {
+          "name": "San Diego",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SD",
+          "region": "West"
+        },
+        {
+          "name": "San Francisco",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SF",
+          "region": "West"
+        },
+        {
+          "name": "Santa Clara",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SC",
+          "region": "West"
+        },
+        {
+          "name": "Seattle",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 54,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "West"
+        },
+        {
+          "name": "Oregon State",
+          "primary": "#D73F09",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 90,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "ORST",
+          "region": "West"
+        },
+        {
+          "name": "Washington State",
+          "primary": "#981E32",
+          "secondary": "#FFFFFF",
+          "tertiary": "#5E6A71",
+          "prestige": 76,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "WSU",
+          "region": "West"
+        }
+      ]
+    },
+    {
+      "name": "Southern",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 57,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "East Tennessee State",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "ETS",
+          "region": "Southeast"
+        },
+        {
+          "name": "Mercer",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "M",
+          "region": "Southeast"
+        },
+        {
+          "name": "Samford",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Southeast"
+        },
+        {
+          "name": "The Citadel",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TC",
+          "region": "Southeast"
+        },
+        {
+          "name": "UNC Greensboro",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "UG",
+          "region": "Southeast"
+        },
+        {
+          "name": "VMI",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Southeast"
+        },
+        {
+          "name": "Western Carolina",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WC",
+          "region": "Southeast"
+        },
+        {
+          "name": "Wofford",
+          "primary": "#003B5C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#FFFFFF",
+          "prestige": 52,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "W",
+          "region": "Southeast"
+        }
+      ]
+    },
+    {
+      "name": "MVC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 56,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Belmont",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Midwest"
+        },
+        {
+          "name": "Bradley",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Midwest"
+        },
+        {
+          "name": "Evansville",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "E",
+          "region": "Midwest"
+        },
+        {
+          "name": "Illinois State",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Indiana State",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Murray State",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "MS",
+          "region": "Midwest"
+        },
+        {
+          "name": "Southern Illinois",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SI",
+          "region": "Midwest"
+        },
+        {
+          "name": "UIC",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "U",
+          "region": "Midwest"
+        },
+        {
+          "name": "Valparaiso",
+          "primary": "#1D3C6A",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C69214",
+          "prestige": 51,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Midwest"
+        }
+      ]
+    },
+    {
+      "name": "Southland",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 54,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Houston Christian",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "HC",
+          "region": "Southwest"
+        },
+        {
+          "name": "Incarnate Word",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "IW",
+          "region": "Southwest"
+        },
+        {
+          "name": "Lamar",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Southwest"
+        },
+        {
+          "name": "McNeese",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "M",
+          "region": "Southwest"
+        },
+        {
+          "name": "New Orleans",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NO",
+          "region": "Southwest"
+        },
+        {
+          "name": "Nicholls",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "N",
+          "region": "Southwest"
+        },
+        {
+          "name": "Northwestern State",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NS",
+          "region": "Southwest"
+        },
+        {
+          "name": "Southeastern Louisiana",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SL",
+          "region": "Southwest"
+        },
+        {
+          "name": "Stephen F. Austin",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SFA",
+          "region": "Southwest"
+        },
+        {
+          "name": "Texas A&M-Corpus Christi",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TAMC",
+          "region": "Southwest"
+        },
+        {
+          "name": "UTRGV",
+          "primary": "#00558C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F2A900",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "U",
+          "region": "Southwest"
+        }
+      ]
+    },
+    {
+      "name": "ASUN",
+      "requiredConferenceGames": 15,
+      "conferencePrestige": 53,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Austin Peay",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "AP",
+          "region": "Southeast"
+        },
+        {
+          "name": "Bellarmine",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Southeast"
+        },
+        {
+          "name": "Central Arkansas",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "CA",
+          "region": "Southeast"
+        },
+        {
+          "name": "Eastern Kentucky",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "EK",
+          "region": "Southeast"
+        },
+        {
+          "name": "FGCU",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "F",
+          "region": "Southeast"
+        },
+        {
+          "name": "Jacksonville",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "J",
+          "region": "Southeast"
+        },
+        {
+          "name": "Lipscomb",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Southeast"
+        },
+        {
+          "name": "North Alabama",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NA",
+          "region": "Southeast"
+        },
+        {
+          "name": "North Florida",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "NF",
+          "region": "Southeast"
+        },
+        {
+          "name": "Queens",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "Q",
+          "region": "Southeast"
+        },
+        {
+          "name": "Stetson",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Southeast"
+        },
+        {
+          "name": "West Georgia",
+          "primary": "#005A9C",
+          "secondary": "#FFFFFF",
+          "tertiary": "#F5A623",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WG",
+          "region": "Southeast"
+        }
+      ]
+    },
+    {
+      "name": "Big East",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 54,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Butler",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Northeast"
+        },
+        {
+          "name": "Connecticut",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast"
+        },
+        {
+          "name": "Creighton",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast"
+        },
+        {
+          "name": "Georgetown",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "G",
+          "region": "Northeast"
+        },
+        {
+          "name": "St. John’s",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 78,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "SJ",
+          "region": "Northeast"
+        },
+        {
+          "name": "Seton Hall",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SH",
+          "region": "Northeast"
+        },
+        {
+          "name": "Villanova",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Northeast"
+        },
+        {
+          "name": "Xavier",
+          "primary": "#0B1F41",
+          "secondary": "#FFFFFF",
+          "tertiary": "#D71920",
+          "prestige": 49,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "X",
+          "region": "Northeast"
+        }
+      ]
+    },
+    {
+      "name": "A-10",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 53,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Davidson",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "D",
+          "region": "Northeast"
+        },
+        {
+          "name": "Dayton",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "D",
+          "region": "Northeast"
+        },
+        {
+          "name": "Fordham",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "F",
+          "region": "Northeast"
+        },
+        {
+          "name": "George Mason",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "GM",
+          "region": "Northeast"
+        },
+        {
+          "name": "George Washington",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "GW",
+          "region": "Northeast"
+        },
+        {
+          "name": "La Salle",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LS",
+          "region": "Northeast"
+        },
+        {
+          "name": "Rhode Island",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "RI",
+          "region": "Northeast"
+        },
+        {
+          "name": "Richmond",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "R",
+          "region": "Northeast"
+        },
+        {
+          "name": "Saint Louis",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SL",
+          "region": "Northeast"
+        },
+        {
+          "name": "VCU",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 48,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "V",
+          "region": "Northeast"
+        }
+      ]
+    },
+    {
+      "name": "OVC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 49,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Eastern Illinois",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "EI",
+          "region": "Midwest"
+        },
+        {
+          "name": "Lindenwood",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Midwest"
+        },
+        {
+          "name": "Little Rock",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 80,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Balanced",
+          "abbreviation": "LR",
+          "region": "Midwest"
+        },
+        {
+          "name": "Morehead State",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "MS",
+          "region": "Midwest"
+        },
+        {
+          "name": "SIUE",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "S",
+          "region": "Midwest"
+        },
+        {
+          "name": "Southeast Missouri",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SM",
+          "region": "Midwest"
+        },
+        {
+          "name": "Southern Indiana",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "SI",
+          "region": "Midwest"
+        },
+        {
+          "name": "Tennessee Tech",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "TT",
+          "region": "Midwest"
+        },
+        {
+          "name": "UT Martin",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "UM",
+          "region": "Midwest"
+        },
+        {
+          "name": "Western Illinois",
+          "primary": "#1F4E79",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C9A227",
+          "prestige": 44,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "WI",
+          "region": "Midwest"
+        }
+      ]
+    },
+    {
+      "name": "Patriot",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 43,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Army",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "A",
+          "region": "Northeast"
+        },
+        {
+          "name": "Bucknell",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "B",
+          "region": "Northeast"
+        },
+        {
+          "name": "Holy Cross",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "HC",
+          "region": "Northeast"
+        },
+        {
+          "name": "Lafayette",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Northeast"
+        },
+        {
+          "name": "Lehigh",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "L",
+          "region": "Northeast"
+        },
+        {
+          "name": "Navy",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "N",
+          "region": "Northeast"
+        },
+        {
+          "name": "Colgate",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "C",
+          "region": "Northeast"
+        },
+        {
+          "name": "Loyola Maryland",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "LM",
+          "region": "Northeast"
+        },
+        {
+          "name": "Boston University",
+          "primary": "#003B70",
+          "secondary": "#FFFFFF",
+          "tertiary": "#C8102E",
+          "prestige": 38,
+          "offenseScheme": "speedGame",
+          "defenseScheme": "Finesse",
+          "abbreviation": "BU",
+          "region": "Northeast"
+        }
+      ]
+    },
+    {
+      "name": "WAC",
+      "requiredConferenceGames": 12,
+      "conferencePrestige": 50,
+      "tier": "Non-Power",
+      "teams": [
+        {
+          "name": "Grand Canyon",
+          "primary": "#522398",
+          "secondary": "#FFFFFF",
+          "tertiary": "#000000",
+          "prestige": 76,
+          "offenseScheme": "balanced",
+          "defenseScheme": "Ground Ball",
+          "abbreviation": "GCU",
+          "region": "West"
+        }
+      ]
+    }
+  ],
+  "independents": [],
+  "rivalries": [
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Texas A&M",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "Oklahoma",
+      "teamB": "Oklahoma State",
+      "mutual": true
+    },
+    {
+      "teamA": "Florida",
+      "teamB": "Florida State",
+      "mutual": true
+    },
+    {
+      "teamA": "Georgia",
+      "teamB": "Georgia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "Clemson",
+      "teamB": "South Carolina",
+      "mutual": true
+    },
+    {
+      "teamA": "North Carolina",
+      "teamB": "NC State",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana",
+      "teamB": "ULM",
+      "mutual": true
+    },
+    {
+      "teamA": "Southern Miss",
+      "teamB": "Louisiana Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "East Carolina",
+      "teamB": "Charlotte",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "West Virginia",
+      "teamB": "Pittsburgh",
+      "mutual": true
+    },
+    {
+      "teamA": "Coastal Carolina",
+      "teamB": "App State",
+      "mutual": true
+    },
+    {
+      "teamA": "Cal Poly",
+      "teamB": "UC Santa Barbara",
+      "mutual": true
+    },
+    {
+      "teamA": "UC Irvine",
+      "teamB": "Long Beach State",
+      "mutual": true
+    },
+    {
+      "teamA": "Gonzaga",
+      "teamB": "Washington State",
+      "mutual": true
+    }
+  ],
+  "protectedPairs": [
+    {
+      "teamA": "Alabama",
+      "teamB": "Auburn",
+      "mutual": true
+    },
+    {
+      "teamA": "LSU",
+      "teamB": "Texas A&M",
+      "mutual": true
+    },
+    {
+      "teamA": "Texas",
+      "teamB": "Oklahoma",
+      "mutual": true
+    },
+    {
+      "teamA": "North Carolina",
+      "teamB": "NC State",
+      "mutual": true
+    },
+    {
+      "teamA": "Virginia",
+      "teamB": "Virginia Tech",
+      "mutual": true
+    },
+    {
+      "teamA": "USC",
+      "teamB": "UCLA",
+      "mutual": true
+    },
+    {
+      "teamA": "Oregon",
+      "teamB": "Washington",
+      "mutual": true
+    },
+    {
+      "teamA": "Arizona",
+      "teamB": "Arizona State",
+      "mutual": true
+    },
+    {
+      "teamA": "Louisiana",
+      "teamB": "ULM",
+      "mutual": true
+    },
+    {
+      "teamA": "East Carolina",
+      "teamB": "Charlotte",
+      "mutual": true
+    },
+    {
+      "teamA": "Kansas",
+      "teamB": "Kansas State",
+      "mutual": true
+    },
+    {
+      "teamA": "Coastal Carolina",
+      "teamB": "App State",
+      "mutual": true
+    },
+    {
+      "teamA": "Cal Poly",
+      "teamB": "UC Santa Barbara",
+      "mutual": true
+    },
+    {
+      "teamA": "UC Irvine",
+      "teamB": "Long Beach State",
+      "mutual": true
+    }
+  ],
+  "tournamentLogoURL": "",
+  "subdivisionTeams": [],
+  "awardCustomizations": [
+    {
+      "awardType": "Best Player Award",
+      "customName": "National Player of the Year"
+    },
+    {
+      "awardType": "Best Offensive Player Award",
+      "customName": "National Offensive Player of the Year"
+    },
+    {
+      "awardType": "Starting Pitcher of the Year",
+      "customName": "National Pitcher of the Year"
+    }
+  ]
+}
